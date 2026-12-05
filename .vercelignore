@@ -1,0 +1,8 @@
+workspace
+.pocketcode-token
+*.zip
+start.sh
+start.bat
+start-termux.sh
+Pocket Code.command
+node_modules
